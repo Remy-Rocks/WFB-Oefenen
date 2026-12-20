@@ -1,0 +1,18 @@
+:root {
+    --petrol: #0f4c5c;
+    --petrol-dark: #09323d;
+    --teal: #008e76;
+    --accent: #44c8f5;
+    --accent-soft: #e0f5fe;
+    --bg-page: #f4f7f9;
+    --bg-card: #ffffff;
+    --bg-code: #16222a;
+    --text-main: #1f2933;
+    --text-muted: #52606d;
+    --border-light: #d9e2ec;
+    --danger: #d64545;
+    --success: #199473;
+    --warning: #e9b949;
+    --radius: 10px;
+    --shadow: 0 3px 10px rgba(15, 76, 92, 0.07);
+}
