@@ -27,7 +27,7 @@ body {
 
 }
 
-
+/*region nav-bar*/
 nav {
     display: flex;
     flex-direction: column;
@@ -49,8 +49,6 @@ nav button{
     font-weight: bolder;
 }
 
-
-
 #nav-items ul {
     text-decoration: none;
     list-style: none;
@@ -70,6 +68,8 @@ nav button{
 
 }
 
+/*endregion*/
+
 /*maken van header flex*/
 header {
     display: flex;
@@ -81,6 +81,8 @@ header {
     background-color: #0f4c5c;
     color: white;
 }
+
+
 
 header span{
 
