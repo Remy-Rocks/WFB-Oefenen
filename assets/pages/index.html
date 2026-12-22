@@ -53,19 +53,38 @@
 
 
 <main>
-    <section class="section-content" >
-        <header class="section-header">
+    <section >
+        <header>
             <h2>H1-H2. Structuur, Hoofdingen & CSS Box Model</h2>
             <p class="tag">Basis HTML & CSS</p>
         </header>
 
         <div id="content">
-            <p>Gebruik slechts èèn <code > h1 </code> per pagina en sla geen niveaus over. Hieronder zie je de hiëarchie <code>h3</code> tem <code>h6</code></p>
+            <p>Gebruik slechts <span class="bold">èèn</span> <code > &lt;h1&gt;</code> per pagina en sla geen niveaus over. Hieronder zie je de hiëarchie <code>&lt;h3&gt;</code> t.e.m <code>&lt;h6&gt;</code></p>
 
-            <h3>Hoofding niveau 3</h3>
-            <h4>Hoofding niveau 4</h4>
-            <h5>Hoofding niveau 5</h5>
-            <h6>Hoofding niveau 6</h6>
+            <h3>Hoofding niveau (&lt;h3&gt;)</h3>
+            <h4>Hoofding niveau (&lt;h4&gt;)</h4>
+            <h5>Hoofding niveau (&lt;h5&gt;)</h5>
+            <h6>HOOFDING NIVEAU (&lt;h6&gt;)</h6>
+
+
+            <h3>Visueel CSS Box Model</h3>
+
+            <div id="margin-demo">
+                <p><strong>Margin</strong>(buitenste witruimte)</p>
+                <div id="border-demo">
+                    <p><strong>Border</strong>(rand rond padding & content)</p>
+                    <div id="padding-demo">
+                        <p><strong>Padding</strong>(opvulling rond)</p>
+
+                        <div id="content-demo">
+                            <p><strong>Content (inhoud: width & height)</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Block vs. Inline element</h3>
         </div>
 
     </section>
