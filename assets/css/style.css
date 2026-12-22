@@ -112,3 +112,19 @@ header span{
     font-family: sans-serif;
     text-align: center;
 }
+
+footer {
+    padding: 1.35rem 1.75rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: #444a93;
+    color: white;
+    align-items: center;
+}
+
+footer p {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
