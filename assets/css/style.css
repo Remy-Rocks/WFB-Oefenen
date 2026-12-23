@@ -33,12 +33,11 @@ h5, h6 {
 
 body {
     margin: 0;
-    font-family: sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
     background-color: #f4f7f9;
-
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
 
 
 }
@@ -221,3 +220,24 @@ code {
 #boxmodel-demostration {
     font-size: 13px;
 }
+
+.showcase {
+    background-color: #fcf7c1;
+    padding: 0.4em;
+    border-radius: var(--radius);
+    border: 1px solid orange;
+
+}
+
+.span-demo {
+    background-color: #dafae5;
+    padding: 0.1rem;
+    border: 1px solid var( --teal);
+}
+
+.showcase p {
+    margin : 0;
+    padding: 0.5em;
+
+}
+
