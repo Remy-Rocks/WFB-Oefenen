@@ -13,7 +13,7 @@
 
 
 <!--HEADER-->
-<header>
+<header id = "head">
 
     <span id="logo"><strong>HOWEST</strong></span>
 
@@ -51,12 +51,62 @@
 
 </nav>
 
+
+<main>
+    <section >
+        <header>
+            <h2>H1-H2. Structuur, Hoofdingen & CSS Box Model</h2>
+            <p class="tag">Basis HTML & CSS</p>
+        </header>
+
+        <div id="content">
+            <p>Gebruik slechts <span class="bold">èèn</span> <code > &lt;h1&gt;</code> per pagina en sla geen niveaus over. Hieronder zie je de hiëarchie <code>&lt;h3&gt;</code> t.e.m <code>&lt;h6&gt;</code></p>
+
+            <h3>Hoofding niveau (&lt;h3&gt;)</h3>
+            <h4>Hoofding niveau (&lt;h4&gt;)</h4>
+            <h5>Hoofding niveau (&lt;h5&gt;)</h5>
+            <h6>HOOFDING NIVEAU (&lt;h6&gt;)</h6>
+
+
+            <h3>Visueel CSS Box Model</h3>
+            <div id="boxmodel-demostration">
+
+            <div id="margin-demo">
+                <p><strong>Margin</strong>(buitenste witruimte)</p>
+                <div id="border-demo">
+                    <strong>Border</strong> (rand rond padding & content)
+                    <div id="padding-demo">
+                        <strong>Padding</strong>(opvulling rond content)
+                        <div id="content-demo">
+                            <strong>Content (inhoud:width & height)</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+            <h3>Block vs. Inline element</h3>
+
+            <div class="showcase">
+                <p>Ik ben een <code>&lt;div&gt;</code> (block): ik neem 100% breedte in.</p>
+            </div>
+
+            <p class="showcase">
+                ik ben een &lt;p&gt;(block) met daarin een <span class="span-demo">&lt;span&gt; (inline)</span>
+                en nog een <span class="span-demo">&lt;span&gt; (inline)</span> op dezelfde regel.
+            </p>
+
+        </div>
+
+    </section>
+</main>
+
+
 <footer>
     <h1>halloo</h1>
     <h2>Test</h2>
 </footer>
-
-
 
 <script src="../open-close-nav.js"> </script>
 </body>
