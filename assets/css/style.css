@@ -165,39 +165,41 @@ code {
 
 /*VISUEEL CSS BOX MODEL STYLE*/
 #margin-demo {
-
+    display: flex;
     background-color: orange;
-    height: 100%;
+    height: 14rem;
     text-align: center;
-    display: block;
     align-items: center;
     padding-bottom: 5px;
+    flex-direction: column;
 }
 
 
-
 #border-demo {
-
+    display: flex;
+    flex-direction: column;
     background-color: #0f4c5c;
-    height: 11rem;
-    width: 80%;
-    justify-content: center;
-    display: block;
-    margin: 2rem;
+    width: 85%;
+    height: 10rem;
+    color: white;
+    align-items: center;
 
 }
 
 #padding-demo {
-    background-color: red;
-    width: 80%;
-    margin: 2rem;
-    height: 7rem;
+    display: flex;
+    flex-direction: column;
+    background-color: #008e76;
+    width: 90%;
+    height: 8rem;
+    align-items: center;
+    padding-top: 1rem;
+
 }
 
 #content-demo {
-    background-color: #e9b949;
-    width: 80%;
-    height: 4rem;
-    margin: 1.2rem;
-}
+    background-color: #44c8f5;
+    width: 90%;
+    height: 8rem;
 
+}
